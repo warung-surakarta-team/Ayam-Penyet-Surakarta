@@ -1,0 +1,192 @@
+/* =========================================================
+   BASE LAYOUT HOME 
+   ========================================================= */
+#beranda {
+    background-color: #FAF5EB !important;
+    background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png') !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 140px !important; 
+    padding: 0 0 140px 0 !important;
+    position: relative;
+    overflow: hidden;
+}
+
+/* =========================================================
+   MACHINERY SLIDESHOW BANNER
+   ========================================================= */
+.hero-box {
+    width: 100% !important;
+    max-width: 100% !important; 
+    height: 100vh !important; 
+    margin: 0 !important;
+    border-radius: 0 !important; 
+    border: none !important; 
+    
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important; 
+    text-align: center !important; 
+    padding: 40px 10% !important; 
+    
+    background-color: #1A3312 !important;
+    background-image: linear-gradient(180deg, rgba(26, 51, 18, 0.45) 0%, rgba(15, 28, 10, 0.65) 100%), url('ayam ungkep2.jpg') !important;
+    
+    background-size: cover !important;
+    background-position: center center !important; 
+    background-repeat: no-repeat !important;
+    transition: background-image 1.2s ease-in-out !important; 
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 15px 40px rgba(15, 28, 10, 0.15) !important;
+}
+
+.hero-box.slide-1 { background-image: linear-gradient(180deg, rgba(26, 51, 18, 0.45) 0%, rgba(15, 28, 10, 0.65) 100%), url('ayam ungkep2.jpg') !important; }
+.hero-box.slide-2 { background-image: linear-gradient(180deg, rgba(26, 51, 18, 0.45) 0%, rgba(15, 28, 10, 0.65) 100%), url('ayam ungkep.jpg') !important; }
+.hero-box.slide-3 { background-image: linear-gradient(180deg, rgba(26, 51, 18, 0.45) 0%, rgba(15, 28, 10, 0.65) 100%), url('wood.jpg') !important; }
+
+.hero-text-content { 
+    max-width: 900px !important; 
+    margin: 0 auto !important;
+    text-align: center !important;
+}
+.hero-text-content h2 { 
+    font-size: 64px !important; 
+    margin-bottom: 25px !important; 
+    font-weight: 700 !important; 
+    line-height: 1.2 !important; 
+    font-family: 'Playfair Display', serif; 
+    color: #FFFFFF !important; 
+    text-shadow: 0 4px 20px rgba(0,0,0,0.55); 
+}
+.hero-text-content h2 span { color: #E5A93C !important; }
+.hero-text-content p { 
+    font-size: 23px !important; 
+    margin-bottom: 45px !important; 
+    font-weight: 400 !important;
+    line-height: 1.6 !important; 
+    color: #FAF5EB !important; 
+    text-shadow: 0 2px 12px rgba(0,0,0,0.55);
+}
+
+.hero-btns {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;
+    justify-content: center;
+}
+.btn-primary, .btn-wa { display: inline-block !important; padding: 16px 40px !important; border-radius: 4px !important; font-weight: 600 !important; text-decoration: none !important; transition: 0.3s !important; font-size: 15px !important; text-transform: uppercase !important; letter-spacing: 0.5px !important; }
+.btn-primary { background: #E5A93C !important; color: #1A3312 !important; box-shadow: 0 10px 25px rgba(229, 169, 60, 0.25) !important; }
+.btn-wa { border: 2px solid #E5A93C !important; color: #FFF !important; background: transparent !important; }
+.btn-primary:hover { background: #FFF !important; color: #1A3312 !important; transform: translateY(-3px) !important; }
+.btn-wa:hover { background: #E5A93C !important; color: #1A3312 !important; transform: translateY(-3px) !important; }
+
+.hero-image-content { display: none !important; }
+
+/* =========================================================
+   LAYER 2 & 3: CERITA KAMI & TIGA PILAR 
+   ========================================================= */
+.home-statement-block {
+    width: 100%;
+    max-width: 1150px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    padding: 0 40px;
+}
+.statement-side { flex: 1; }
+.statement-side span { color: #BC4A3C !important; font-size: 13px; font-weight: 700; letter-spacing: 3px; display: block; margin-bottom: 15px; }
+.statement-side h3 { font-size: 38px; color: #1A3312 !important; line-height: 1.3; font-weight: 700; font-family: 'Playfair Display', serif; }
+.statement-desc { flex: 1.2; }
+.statement-desc p { font-size: 18px; color: #3D4A3A !important; line-height: 2 !important; }
+
+.home-features-section { width: 100%; max-width: 1150px; }
+.features-header { text-align: center; margin-bottom: 60px; }
+.features-header h2 { font-size: 42px; color: #1A3312 !important; margin-bottom: 15px; font-family: 'Playfair Display', serif; }
+.features-header p { font-size: 18px; color: #556651 !important; }
+.features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px; }
+.feature-card { background: #FFFFFF !important; border: 1px solid rgba(229, 169, 60, 0.25) !important; padding: 45px 35px; border-radius: 4px; position: relative; box-shadow: 0 15px 35px rgba(26, 51, 18, 0.03) !important; transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1); }
+.feature-card:hover { border-color: #1A3312 !important; transform: translateY(-8px) !important; box-shadow: 0 25px 45px rgba(26, 51, 18, 0.1) !important; }
+.feat-number { font-family: 'Playfair Display', serif; font-size: 64px; font-weight: 900; color: rgba(229, 169, 60, 0.3) !important; display: block; margin-bottom: 10px; line-height: 1; }
+.feature-card:hover .feat-number { color: #E5A93C !important; }
+.feature-card h4 { font-size: 21px; color: #1A3312 !important; margin-bottom: 15px; font-weight: 600; }
+.feature-card p { font-size: 15px; color: #556651 !important; line-height: 1.7; }
+
+.features-cta-block {
+    text-align: center !important;
+    margin-top: 80px !important; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.cta-line { width: 150px; height: 1px; background: rgba(26, 51, 18, 0.15); margin-bottom: 10px; }
+.features-cta-block p { font-size: 18px !important; color: #556651 !important; font-style: italic; font-family: 'Playfair Display', serif; }
+.btn-primary-cta { display: inline-block !important; padding: 16px 45px !important; background: #1A3312 !important; color: #E5A93C !important; font-weight: 600; text-decoration: none !important; border-radius: 4px; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 10px 30px rgba(26, 51, 18, 0.12) !important; transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1); }
+.btn-primary-cta:hover { background: #E5A93C !important; color: #1A3312 !important; transform: translateY(-3px) !important; box-shadow: 0 15px 35px rgba(229, 169, 60, 0.25) !important; }
+
+/* =========================================================
+   RESPONSIVE DESIGN SCREEN HP (REVISI FINAL MENTOK)
+   ========================================================= */
+@media screen and (max-width: 900px) {
+    /* FULL LAYAR & PAKSA KAMERA MENTOK BAWAH BIAR AYAM KELIHATAN */
+    .hero-box { 
+        height: 100vh; 
+        min-height: 100vh !important;
+        padding: 60px 20px 40px 20px !important; 
+        text-align: center !important; 
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important; 
+        background-position: center bottom !important; /* Paksa sorot ke bawah */
+    }
+    
+    .hero-text-content { 
+        height: auto !important; 
+        padding: 0 !important;
+    }
+    
+    /* TEKS DIPAKSA BESAR BIAR KELIHATAN BEDANYA */
+    .hero-text-content h2 { 
+        font-size: 36px !important; 
+        margin-bottom: 15px !important; 
+        line-height: 1.3 !important; 
+    }
+    .hero-text-content p { 
+        font-size: 16px !important; 
+        line-height: 1.6 !important; 
+        margin-bottom: 30px !important; 
+        padding: 0 15px !important; 
+    }
+    #teks-sapaan { 
+        font-size: 15px !important; 
+        margin-top: 0px !important; 
+        margin-bottom: 10px !important; 
+    }
+    
+    /* TOMBOL DIBIKIN LEBIH TEGAS */
+    .hero-btns { 
+        display: flex !important; 
+        flex-direction: column !important; 
+        align-items: center !important; 
+        gap: 15px !important; 
+        width: 100% !important; 
+        justify-content: center !important; 
+    }
+    .hero-btns a { 
+        width: 100% !important; 
+        max-width: 280px !important; 
+        font-size: 15px !important; 
+        padding: 14px !important; 
+        text-align: center !important; 
+    }
+
+    /* Blok Pilar Bawah */
+    .home-statement-block { flex-direction: column !important; gap: 25px !important; padding: 0 15px !important; }
+    .features-grid { grid-template-columns: 1fr !important; }
+    .features-cta-block { margin-top: 50px !important; }
+    .btn-primary-cta { padding: 14px 30px !important; font-size: 13px !important; width: 100% !important; max-width: 320px !important; }
+}

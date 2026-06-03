@@ -1,0 +1,183 @@
+/* =========================================================
+   BASE LAYOUT MENU
+   ========================================================= */
+#menu {
+    background-color: #FAF5EB !important;
+    background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png') !important;
+    padding: 15px 20px 100px 20px !important;
+    min-height: 100vh;
+}
+
+/* Pita Kategori Premium (WARNA HIJAU ZAITUN SUPER GELAP BIAR KONTRAS) */
+.submenu-dark {
+    /* 🔥 FIX: Warna diubah ke hijau yang jauh lebih gelap biar ada batas jelas sama header */
+    background-color: #0D160A; 
+    
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    border-top: 1px solid rgba(229, 169, 60, 0.1); /* Garis emas dibikin lebih tipis */
+    position: sticky;
+    top: 74px; 
+    z-index: 99;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Bayangan ditebelin dikit */
+}
+.submenu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+.submenu-list li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+.submenu-list li a:hover, .submenu-list li a.active {
+    color: #E5A93C; 
+}
+
+/* =========================================================
+   HEADER MENU
+   ========================================================= */
+.menu-header {
+    text-align: center;
+    margin-bottom: 40px !important;
+}
+
+.subtitle-gold {
+    color: #E5A93C;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.page-title {
+    font-size: 42px;
+    /* 🔥 FIX: Warna judul dibikin hijau daun gelap biar lebih hidup */
+    color: #172A10; 
+    text-transform: uppercase;
+    font-weight: 900;
+    margin-bottom: 20px;
+    margin-top: -10px;
+}
+.page-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 5px;
+    background: #E5A93C;
+    margin: 20px auto 0;
+}
+.menu-desc {
+    color: #7A8576;
+    font-size: 16px;
+}
+
+/* =========================================================
+   KATEGORI & GRID HORIZONTAL
+   ========================================================= */
+.menu-category-section {
+    margin-bottom: 60px;
+}
+
+/* Judul Kategori diganti hijau tua biar matching */
+.category-title {
+    font-size: 26px;
+    color: #1A3312; 
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+.category-line {
+    width: 50px;
+    height: 4px;
+    background-color: #E5A93C;
+    margin-bottom: 40px;
+}
+
+.menu-grid-horizontal {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+}
+
+/* Desain Kartu Menu Memanjang */
+.menu-card {
+    display: flex; 
+    background: #FFFFFF;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(26, 51, 18, 0.05); /* Efek bayangan pakai tone hijau */
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    height: 200px; 
+    border: 1px solid rgba(26, 51, 18, 0.05);
+}
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(26, 51, 18, 0.1);
+}
+
+.menu-img {
+    flex: 0 0 40%; 
+    overflow: hidden;
+}
+.menu-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+.menu-card:hover .menu-img img {
+    transform: scale(1.05);
+}
+
+.menu-info {
+    flex: 0 0 60%; 
+    padding: 25px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Judul Makanan diganti hijau tua */
+.menu-info h4 {
+    font-size: 18px;
+    color: #1A3312; 
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.menu-info .desc {
+    font-size: 13px;
+    color: #7A8576;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.menu-info .price {
+    font-size: 16px;
+    color: #E5A93C;
+    font-weight: 700;
+    margin-top: auto;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN SCREEN HP
+   ========================================================= */
+@media screen and (max-width: 900px) {
+    .menu-grid-horizontal { grid-template-columns: 1fr; } 
+    .submenu-list { flex-wrap: wrap; gap: 15px; }
+    .menu-card { height: auto; flex-direction: column; } 
+    .menu-img { flex: none; height: 200px; }
+    .menu-info { flex: none; padding: 20px; }
+}

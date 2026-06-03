@@ -1,0 +1,219 @@
+html {
+    scroll-behavior: smooth !important;
+    scroll-padding-top: 75px !important; 
+    background-color: #FAF5EB; 
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Poppins', sans-serif; 
+    background-color: #FAF5EB; 
+    color: #1A3312; 
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    overflow-x: hidden !important; 
+}
+
+h1, h2, h3, h4 { 
+    font-family: 'Playfair Display', serif; 
+}
+
+/* ==========================================
+   HEADER & NAVBAR SULAP LUXURY
+   ========================================== */
+header {
+    background: #1A3312; 
+    padding: 18px 0;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+header h1 { 
+    font-size: 24px; 
+    color: #FFF; 
+    letter-spacing: 0.5px;
+}
+header h1 span { color: #E5A93C; }
+
+/* ==========================================
+   TOMBOL HAMBURGER (GARIS 3) - Sembunyi di PC
+   ========================================== */
+.menu-toggle {
+    display: none; 
+    flex-direction: column;
+    cursor: pointer;
+    z-index: 2001; 
+}
+
+.menu-toggle .bar {
+    width: 30px;
+    height: 3px;
+    background-color: #E5A93C; 
+    margin: 4px 0;
+    transition: 0.4s ease;
+    border-radius: 2px;
+}
+
+nav ul { list-style: none; }
+nav ul li { display: inline-block; margin-left: 25px; }
+nav ul li a {
+    color: #E8E5D9;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    padding: 6px 12px;
+    transition: all 0.3s ease;
+}
+nav ul li a:hover, nav ul li a.active {
+    color: #E5A93C;
+    font-weight: 600;
+}
+
+/* ==========================================
+   STRUKTUR HALAMAN DASAR
+   ========================================== */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column; 
+    width: 100%;
+}
+
+section { 
+    width: 100%;
+    padding: 140px 20px !important; 
+    display: flex !important; 
+    flex-direction: column !important; 
+    align-items: center !important; 
+    position: relative;
+}
+
+.page-title {
+    font-size: 52px !important; 
+    text-align: center;
+    color: #1A3312;
+    font-weight: 700;
+    margin-bottom: 85px !important;
+    position: relative;
+    letter-spacing: 1px;
+}
+.page-title::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: #BC4A3C; 
+}
+
+footer {
+    width: 100%;
+    background: #0D160A;
+    color: #8C9985;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+/* ==========================================
+   EFEK MUNCUL PAS DI-SKROL (SCROLL REVEAL)
+   ========================================== */
+.reveal {
+    opacity: 0 !important;
+    transform: translateY(50px) !important; 
+    transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1) !important; 
+}
+.reveal.active {
+    opacity: 1 !important;
+    transform: translateY(0) !important; 
+}
+
+/* ==========================================
+   TAMPILAN KHUSUS HP (Di Bawah 900px) - MURNI GLOBAL
+   ========================================== */
+@media screen and (max-width: 900px) { 
+    section { padding: 90px 15px !important; }
+    .page-title { font-size: 36px !important; margin-bottom: 50px !important; }
+    
+    .header-container { 
+        flex-direction: row !important; 
+        justify-content: space-between !important;
+        padding: 0 20px;
+    }
+    
+    .menu-toggle { display: flex; }
+
+    nav .nav-list {
+        position: fixed;
+        top: 0;
+        right: -100%; 
+        width: 100%;
+        height: auto; 
+        padding-bottom: 40px; 
+        background-color: #FFFFFF; 
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding-top: 80px; 
+        padding-left: 40px;
+        transition: right 0.5s ease; 
+        z-index: 2000;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15); 
+    }
+    nav .nav-list.active { right: 0; }
+
+    nav .nav-list.active::before {
+        content: "Ayam Penyet Surakarta";
+        position: absolute;
+        top: 25px;
+        left: 20px;
+        font-family: 'Playfair Display', serif;
+        font-size: 20px;
+        color: #1A3312;
+        font-weight: bold;
+    }
+
+    nav .nav-list li { margin: 12px 0; display: block; }
+    
+    nav .nav-list li a {
+        color: #8C8C8C; 
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+    nav .nav-list li a:hover, nav .nav-list li a.active {
+        color: #E5A93C; 
+    }
+
+    .menu-toggle.is-active .bar:nth-child(1) {
+        transform: translateY(11px) rotate(45deg);
+        background-color: #1A3312; 
+    }
+    .menu-toggle.is-active .bar:nth-child(2) { opacity: 0; }
+    .menu-toggle.is-active .bar:nth-child(3) {
+        transform: translateY(-11px) rotate(-45deg);
+        background-color: #1A3312;
+    }
+}

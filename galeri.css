@@ -1,0 +1,113 @@
+/* =========================================================
+   BASE LAYOUT GALERI (PREMIUM CREAM PAPER)
+   ========================================================= */
+#galeri {
+    background-color: #FAF5EB !important;
+    background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png') !important;
+    padding: 70px 20px 120px 20px !important;
+    min-height: 100vh;
+}
+
+.galeri-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+.subtitle-gold {
+    color: #E5A93C;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+}
+.galeri-desc {
+    color: #7A8576;
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   GALERI GRID (NATURAL LAYOUT - ANTI POTONG & ANTI BINGKAI)
+   ========================================================= */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    
+    /* 🔥 KUNCI 1: Biar tingginya natural ngikutin foto asli masing-masing */
+    align-items: start; 
+}
+
+/* Desain Kotak Foto */
+.gallery-item {
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(26, 51, 18, 0.08);
+    border: 1px solid rgba(229, 169, 60, 0.2);
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    
+    /* 🔥 KUNCI 3: Pake height: auto biar fotonya gak dipaksa melar/kepotong */
+    height: auto !important; 
+    display: block; /* Biar gak ada sela kosong di bawah gambar */
+    
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05); /* Kembalikan efek zoom yang keren pas di-hover */
+}
+
+/* Efek Tulisan Muncul Pas di-Hover */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(26,51,18,0.85) 0%, rgba(26,51,18,0) 60%);
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    opacity: 0; 
+    transition: opacity 0.4s ease;
+}
+
+.gallery-item:hover .overlay {
+    opacity: 1; 
+}
+
+.overlay h4 {
+    color: #FFFFFF;
+    font-size: 20px;
+    margin: 0;
+    letter-spacing: 1px;
+    transform: translateY(15px);
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover .overlay h4 {
+    transform: translateY(0); 
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN SCREEN HP
+   ========================================================= */
+@media screen and (max-width: 900px) {
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 15px; }
+    /* Penyesuaian blok share moments buat HP */
+    .home-statement-block { flex-direction: column !important; gap: 20px !important; }
+}
+@media screen and (max-width: 500px) {
+    .gallery-grid { grid-template-columns: 1fr; } 
+    .overlay { opacity: 1; background: linear-gradient(0deg, rgba(26,51,18,0.7) 0%, rgba(26,51,18,0) 50%); } 
+    .overlay h4 { transform: translateY(0); }
+}

@@ -1,0 +1,115 @@
+/* =========================================================
+   BASE LAYOUT LOKASI
+   ========================================================= */
+#lokasi {
+    background-color: #FAF5EB !important;
+    background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png') !important;
+    padding: 70px 20px 100px 20px !important;
+    min-height: calc(100vh - 74px);
+}
+
+.lokasi-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.subtitle-gold {
+    color: #E5A93C;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+}
+.page-title {
+    font-size: 42px;
+    color: #1A3312;
+    text-transform: uppercase;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+.page-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 5px;
+    background: #E5A93C;
+    margin: 15px auto 0;
+}
+
+/* =========================================================
+   KARTU INFO (KEMBALI 3 KOLOM SEJAJAR)
+   ========================================================= */
+.info-grid {
+    display: grid;
+    
+    /* 🔥 FIX UTAMA: Ubah angka 2 jadi 3 biar berjejer sejajar! */
+    grid-template-columns: repeat(3, 1fr); 
+    
+    gap: 30px;
+    
+    /* 🔥 FIX 2: Lebarkan areanya biar 3 kartu gak sesak napas */
+    max-width: 1100px; 
+    
+    margin: 0 auto 40px auto; 
+}
+
+.info-card {
+    background: #FFFFFF;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 4px;
+    border: 1px solid rgba(229, 169, 60, 0.2);
+    box-shadow: 0 10px 25px rgba(26, 51, 18, 0.05);
+    transition: transform 0.3s ease;
+}
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(26, 51, 18, 0.1);
+}
+.info-card .icon {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 12px;
+}
+.info-card h4 {
+    color: #1A3312;
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+.info-card p {
+    color: #7A8576;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* =========================================================
+   BINGKAI GOOGLE MAPS (IKUT LEBAR KARTU)
+   ========================================================= */
+.map-wrapper {
+    /* 🔥 FIX 3: Lebar map disamakan dengan 3 kartu di atasnya */
+    max-width: 1100px; 
+    
+    margin: 0 auto;
+    background: #FFFFFF;
+    border-radius: 6px;
+    overflow: hidden; 
+    box-shadow: 0 20px 45px rgba(26, 51, 18, 0.12);
+    border: 1px solid rgba(229, 169, 60, 0.3);
+}
+
+.map-wrapper iframe {
+    display: block; 
+    width: 100%;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN SCREEN HP
+   ========================================================= */
+@media screen and (max-width: 900px) {
+    .info-grid { grid-template-columns: 1fr; gap: 20px; }
+    .map-wrapper iframe { height: 350px; } 
+}
